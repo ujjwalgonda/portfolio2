@@ -1,0 +1,47 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+
+  /* IMPORTANT */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;   /* same height */
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 25px;
+  flex-grow: 1;   /* pushes button down */
+}
+
+/* Premium Button */
+.gold-btn {
+  background: linear-gradient(45deg, #b8860b, #ffd700);
+  color: #000;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+}

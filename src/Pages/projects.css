@@ -1,0 +1,105 @@
+.projects-page {
+  min-height: 100vh;
+  padding: 120px 20px 80px;
+  text-align: center;
+}
+
+/* Hero Section */
+.projects-hero {
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 60px;
+}
+
+.projects-hero h5 {
+  letter-spacing: 4px;
+  font-size: 13px;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.projects-hero h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.projects-hero p {
+  font-size: 16px;
+  line-height: 1.8;
+  opacity: 0.85;
+}
+
+/* Grid Layout */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CTA Section */
+.projects-cta {
+  margin-top: 100px;
+  padding: 60px 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.projects-cta h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.projects-cta p {
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+/* Gold Button */
+.gold-btn {
+  background: linear-gradient(45deg,#b8860b,#ffd700,#fff5cc);
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(255,215,0,0.4);
+}
+
+/* ---------------- */
+/* RESPONSIVE       */
+/* ---------------- */
+
+@media (max-width: 992px) {
+  .projects-hero h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-page {
+    padding-top: 100px;
+  }
+
+  .projects-hero h1 {
+    font-size: 24px;
+  }
+
+  .projects-hero p {
+    font-size: 14px;
+  }
+
+  .projects-cta h2 {
+    font-size: 22px;
+  }
+}
