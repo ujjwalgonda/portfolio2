@@ -1,0 +1,77 @@
+.festive-page {
+  background: #10232b;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.festive-hero {
+  height: 80vh;
+  background: url("https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.festive-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  text-align: center;
+}
+
+.festive-overlay h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg,#ffd700,#ffcc33,#fff5cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.festive-overlay p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* GRID */
+.festive-collection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 100px 10%;
+}
+
+.festive-card {
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.festive-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s ease;
+}
+
+.festive-card:hover img {
+  transform: scale(1.06);
+}
+
+.festive-card h3 {
+  margin-top: 15px;
+  color: #ffd700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .festive-overlay h1 {
+    font-size: 30px;
+  }
+
+  .festive-card img {
+    height: 250px;
+  }
+}

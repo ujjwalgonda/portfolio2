@@ -1,0 +1,76 @@
+.pret-page {
+  background: #0e1c22;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HERO */
+.pret-hero {
+  height: 80vh;
+  background: url("https://images.unsplash.com/photo-1583391733956-6c78276477e2") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pret-overlay {
+  background: rgba(0,0,0,0.65);
+  padding: 50px;
+  text-align: center;
+}
+
+.pret-overlay h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg,#b8860b,#ffd700,#fff5cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.pret-overlay p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* GRID */
+.pret-collection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 100px 10%;
+}
+
+.pret-card {
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.pret-card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s ease;
+}
+
+.pret-card:hover img {
+  transform: scale(1.05);
+}
+
+.pret-card h3 {
+  margin-top: 15px;
+  color: #ffd700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .pret-overlay h1 {
+    font-size: 30px;
+  }
+
+  .pret-card img {
+    height: 250px;
+  }
+}

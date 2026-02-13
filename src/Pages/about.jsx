@@ -6,64 +6,71 @@ export default function About() {
 
       {/* HERO SECTION */}
       <div className="about-hero">
-        <div className="overlay">
+        <div className="about-overlay">
           <h1>About Indya Poshakh</h1>
           <p>
-            Where Heritage Weaves Meet Modern Elegance
+            Celebrating Heritage. Redefining Luxury.
           </p>
         </div>
       </div>
 
       {/* STORY SECTION */}
       <div className="about-container">
+
         <div className="about-text">
           <h2>Our Story</h2>
           <p>
-            Indya Poshakh was born from a passion to revive India’s timeless
-            craftsmanship while embracing contemporary silhouettes. Every thread,
-            every weave, and every embellishment reflects a deep respect for
-            tradition blended with modern sophistication.
+            Indya Poshakh was founded with a vision to preserve India’s
+            timeless textile traditions while presenting them through a
+            contemporary lens. Our creations embody refined craftsmanship,
+            heritage weaves, and modern silhouettes designed for today’s
+            confident woman.
           </p>
+
           <p>
-            From bridal couture to luxury pret wear, our collections are
-            thoughtfully curated to celebrate individuality, elegance, and
-            cultural heritage.
+            Every ensemble reflects dedication to detail — from intricate
+            embroidery and luxurious fabrics to flawless finishing.
+            We believe fashion is not just attire; it is identity,
+            culture, and self-expression.
           </p>
         </div>
 
         <div className="about-image">
           <img
-            src="#"
+            src="https://images.unsplash.com/photo-1583391733956-6c78276477e2"
             alt="fashion"
           />
         </div>
+
       </div>
 
-      {/* VISION & MISSION */}
-      <div className="vision-section">
-        <div className="vision-card">
+      {/* VALUES SECTION */}
+      <div className="values-section">
+
+        <div className="value-card">
           <h3>Our Vision</h3>
           <p>
-            To redefine ethnic fashion globally by blending heritage artistry
-            with modern luxury.
+            To position Indian heritage fashion on the global stage
+            through timeless luxury and modern elegance.
           </p>
         </div>
 
-        <div className="vision-card">
+        <div className="value-card">
           <h3>Our Mission</h3>
           <p>
-            To craft timeless ensembles that celebrate culture, elegance,
-            and refined craftsmanship.
+            To craft exclusive collections that blend tradition,
+            artistry, and innovation.
           </p>
         </div>
 
-        <div className="vision-card">
+        <div className="value-card">
           <h3>Craftsmanship</h3>
           <p>
-            Every piece is handcrafted with intricate embroidery,
-            premium fabrics, and attention to detail.
+            Handcrafted detailing, premium fabrics, and meticulous
+            finishing define every Indya Poshakh creation.
           </p>
         </div>
+
       </div>
 
     </section>
